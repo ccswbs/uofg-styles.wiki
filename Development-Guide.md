@@ -1,3 +1,11 @@
+## Building
+The uofg-styles stylesheet is built using Gulp.js https://gulpjs.com.
+
+To build you will need the gulp-cli tools which can be installed using npm:
+```bash 
+npm install --global gulp-cli
+```
+
 ## Publishing to npm
 
 The uofg-styles stylesheet is hosted as a npm package. As a result when changes are made, the package must be republished to npm.

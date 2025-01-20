@@ -50,6 +50,7 @@ The `uofg-styles` stylesheet is distributed as an npm package. When making updat
   ```bash
   npm version preminor --preid=rc
   ```
+  The preid doesn't nessessarily need to be ```rc``` but it must NOT be left blank. Other fitting preids are ```alpha``` or ```beta```
 
 - **Verify Version**  
-  Double-check the version listed in `package.json` to ensure the correct version number is set before publishing.
+  Double-check the `package.json` file to ensure the correct version number is set before publishing.

@@ -19,7 +19,7 @@ The `uofg-styles` stylesheet is distributed as an npm package. When making updat
 1.  **Ensure npm Access**  
     Make sure you have an npm account with access to the organization hosting the package: [@uoguelph/uofg-styles](https://www.npmjs.com/package/@uoguelph/uofg-styles).
 2.  **Update Version**  
-    Increment the version number according to [semantic versioning](https://docs.npmjs.com/about-semantic-versioning). To do this, run:
+    Increment the version number according to [semantic versioning](https://docs.npmjs.com/about-semantic-versioning). To do this, run the [npm version command](https://docs.npmjs.com/cli/v8/commands/npm-version):
 
     ```bash
     npm version NEW_VERSION_NUMBER_HERE

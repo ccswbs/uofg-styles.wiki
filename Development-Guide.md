@@ -1,5 +1,3 @@
-University of Guelph Web Components Library
-
 # University of Guelph Web Components Library
 
 Before you begin, it's recommended to familiarize yourself with the following resources. These will provide you with a good understanding of the tools and concepts used in the development of these components:

@@ -1,5 +1,4 @@
-Building the Stylesheet
------------------------
+## Building the Stylesheet
 
 The `uofg-styles` stylesheet is built using [Gulp.js](https://gulpjs.com).
 
@@ -9,10 +8,9 @@ To build the stylesheet, you will need the Gulp CLI, which can be installed glob
 
     npm install --global gulp-cli
 
-* * *
+---
 
-Publishing to npm
------------------
+## Publishing to npm
 
 The `uofg-styles` stylesheet is distributed as an npm package. When making updates, you'll need to publish a new version of the package to npm.
 
@@ -23,27 +21,35 @@ The `uofg-styles` stylesheet is distributed as an npm package. When making updat
 2.  **Update Version**  
     Increment the version number according to [semantic versioning](https://docs.npmjs.com/about-semantic-versioning). To do this, run:
 
+    ```bash
     npm version NEW_VERSION_NUMBER_HERE
+    ```
 
-You can also use predefined version increments like `major`, `minor`, `patch`, or pre-release versions such as `premajor`, `preminor`, `prepatch`, or `prerelease`. For pre-release versions, specify the `--preid` flag, for example:
+    You can also use predefined version increments like `major`, `minor`, `patch`, or pre-release versions such as `premajor`, `preminor`, `prepatch`, or `prerelease`. For pre-release versions, specify the `--preid` flag, for example:
 
+    ```bash
     npm version preminor --preid=rc
+    ```
 
 3.  **Publish to npm**  
     After updating the version, publish the package:
 
+    ```bash
     npm publish
+    ```
 
-* * *
+---
 
 ### Important Considerations
 
-*   **Test Before Production**  
-    Always publish a beta version (using `premajor`, `preminor`, `prepatch`, or `prerelease`) before publishing a stable release. Test the beta version on [gus](https://github.com/ccswbs/gus) by creating a new branch and updating the `gatsby-ssr.js` file to point to your beta version. Alternatively, you can use tools like the [Requestly](https://www.requestly.in/) Chrome extension to test locally.
-*   **Don't Overwrite Production Version**  
-    When publishing a pre-release version, ensure the `--preid` flag is used to avoid overwriting the current production version. For example, if the current version is `1.0.0` and you want to create a pre-release version of `1.1.0`, run:
+- **Test Before Production**  
+  Always publish a beta version (using `premajor`, `preminor`, `prepatch`, or `prerelease`) before publishing a stable release. Test the beta version on [gus](https://github.com/ccswbs/gus) by creating a new branch and updating the `gatsby-ssr.js` file to point to your beta version. Alternatively, you can use tools like the [Requestly](https://www.requestly.in/) Chrome extension to test locally.
+- **Don't Overwrite Production Version**  
+  When publishing a pre-release version, ensure the `--preid` flag is used to avoid overwriting the current production version. For example, if the current version is `1.0.0` and you want to create a pre-release version of `1.1.0`, run:
 
-    npm version preminor --preid=rc
+  ```bash
+  npm version preminor --preid=rc
+  ```
 
-*   **Verify Version**  
-    Double-check the `package.json` file to ensure the correct version number is set before publishing.
+- **Verify Version**  
+  Double-check the `package.json` file to ensure the correct version number is set before publishing.

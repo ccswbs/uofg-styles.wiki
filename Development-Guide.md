@@ -52,4 +52,4 @@ The `uofg-styles` stylesheet is distributed as an npm package. When making updat
   ```
 
 - **Verify Version**  
-  Double-check the `package.json` file to ensure the correct version number is set before publishing.
+  Double-check the version listed in `package.json` to ensure the correct version number is set before publishing.

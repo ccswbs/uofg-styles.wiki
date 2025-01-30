@@ -32,8 +32,6 @@ This will cause changes in the main stylesheet file to cause rebuilds automatica
 
 ## Publishing to npm
 
-The `uofg-styles` stylesheet is distributed as an npm package. When making updates, you'll need to publish a new version of the package to npm.
-
 ### Steps to Publish
 
 1.  **Ensure npm Access**  
@@ -58,12 +56,11 @@ The `uofg-styles` stylesheet is distributed as an npm package. When making updat
     npm publish
     ```
 
-4. **Ensure the production version is still pointing to the correct package**
-   Ensure the `latest` tag is still pointing to the correct production package. For example, if you have just published a release candidate 3.0.0-rc.1 and the production version is 1.0.0, you can run the following command to ensure the production package is still pointing to 1.0.0 as the latest version.
+    If you are publishing a pre-release version, then make sure to specify the `--tag` flag, for example:
 
-   ```bash
-   npm dist-tag add @uoguelph/uofg-styles@1.0.0 latest
-   ```
+    ```bash
+    npm publish --tag rc
+    ```
 
 ---
 
@@ -71,14 +68,23 @@ The `uofg-styles` stylesheet is distributed as an npm package. When making updat
 
 - **Test Before Production**  
   Always publish a beta version (using `premajor`, `preminor`, `prepatch`, or `prerelease`) before publishing a stable release. Test the beta version on [gus](https://github.com/ccswbs/gus) by creating a new branch and updating the `gatsby-ssr.js` file to point to your beta version. Alternatively, you can use tools like the [Requestly](https://www.requestly.in/) Chrome extension to test locally.
+
 - **Don't Overwrite Production Version**  
   When publishing a pre-release version, ensure the `--preid` flag is used to avoid overwriting the current production version. For example, if the current version is `1.0.0` and you want to create a pre-release version of `1.1.0`, run:
 
   ```bash
   npm version preminor --preid=rc
   ```
-  The preid doesn't nessessarily need to be ```rc``` but it must NOT be left blank. Other fitting preids are ```alpha``` or ```beta```
+
+  The preid doesn't nessessarily need to be `rc` but it must NOT be left blank. Other fitting preids are `alpha` or `beta`
 
 - **Verify Version**  
   Double-check the `package.json` file to ensure the correct version number is set before publishing.
 
+- **Publishing a Test Version**
+
+  When publishing, make sure to include `--tag YOUR_PREID`. This will ensure that your pre-release version doesn't get tagged as the latest release. For example, if I created my package version with `--preid=rc`, then I would publish using the command
+
+  ```bash
+  npm publish --tag rc
+  ```

@@ -58,6 +58,13 @@ The `uofg-styles` stylesheet is distributed as an npm package. When making updat
     npm publish
     ```
 
+4. **Ensure the production version is still pointing to the correct package**
+   Ensure the `latest` tag is still pointing to the correct production package. For example, if you have just published a release candidate 3.0.0-rc.1 and the production version is 1.0.0, you can run the following command to ensure the production package is still pointing to 1.0.0 as the latest version.
+
+   ```bash
+   npm dist-tag add @uoguelph/uofg-styles@1.0.0 latest
+   ```
+
 ---
 
 ### Important Considerations
